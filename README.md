@@ -1,5 +1,5 @@
 # Desmos Games
-Desmos Games is an HTML game website that is consistently updated. It currently has over 70 games, along with other useful resources.  
+Desmos Games is a chromebook only HTML game website that is consistently updated. It currently has over 70 games, along with other useful resources.  
 Link (Chromebook): [Desmos Games Link](https://tinyurl.com/pigbertgames2)
 > [!NOTE]
 > Do not download any of the files. Instead, read the instructions.
